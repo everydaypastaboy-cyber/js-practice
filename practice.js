@@ -88,3 +88,6 @@ if (car < car2) {
 } else {
     console.log(`${car.name}のほうが安い`);
 }     
+
+console.log(`${car.name}の年間ガソリン代：約${cost.toLocaleString()}円`);
+console.log(`${car2.name}の年間ガソリン代：約${cost2.toLocaleString()}円`);
