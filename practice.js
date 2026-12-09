@@ -73,3 +73,18 @@ const cheap = prices.filter((p) => p <= 500);
 const cheapTotal = cheap.reduce((sum, p) => sum + p, 0);
 
 console.log(`500円未満の合計:${cheapTotal}円`);
+
+const car2 = {
+    name: "RX-8",
+    price: 1300000,
+    fuel: 6, //燃費リッター６
+    };
+
+const cost1 = yearlyGasCost(car, 8000, 170);
+const cost2 = yearlyGasCost(car2, 8000, 180);
+
+if (car < car2) {
+    console.log(`${car.name}のほうが安い`);
+} else {
+    console.log(`${car.name}のほうが安い`);
+}     
