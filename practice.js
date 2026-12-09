@@ -61,3 +61,15 @@ function yearlyGasCost(car, kmPerYear, gasPrice) {
 }
 const cost = yearlyGasCost(car, 8000, 170);
 console.log(`${car.name}の年間ガソリン代：約${cost.toLocaleString()}円`);
+
+fruits.push("ぶどう");
+
+for (const fruit of fruits) {
+    console.log(`${fruit}が好きです`);
+}
+
+const cheap = prices.filter((p) => p <= 500);
+
+const cheapTotal = cheap.reduce((sum, p) => sum + p, 0);
+
+console.log(`500円未満の合計:${cheapTotal}円`);
